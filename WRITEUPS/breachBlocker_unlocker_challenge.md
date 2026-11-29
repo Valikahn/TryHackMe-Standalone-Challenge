@@ -1,6 +1,6 @@
 # BreachBlocker Unlocker Challenge
 
-![Standalone Challenges Banner](./../IMAGES/breachblocker_unlocker_img.png?raw=true)
+![BreachBlocker Unlocker Challenge](./../IMAGES/breachblocker_unlocker_img.png?raw=true)
 
 **Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[BreachBlocker Unlocker](https://tryhackme.com/room/sq4-aoc2025-32LoZ4zePK)*
 
