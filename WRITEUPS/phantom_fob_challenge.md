@@ -1,6 +1,6 @@
 # Phantom Fob Challenge
 
-<!-- Banner placeholder: ![Banner](./../IMAGES/phantom_fob_img.png?raw=true) -->
+![Banner](./../IMAGES/phantom_fob_img.png?raw=true)
 
 **Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Phantom Fob](https://tryhackme.com/room/phantomfob)*
 
