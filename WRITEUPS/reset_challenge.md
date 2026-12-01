@@ -33,7 +33,7 @@ The TryHackMe team and the wider cyber security community make it possible to pr
 
 The target was a Windows domain controller. Anonymous access to an SMB share exposed onboarding material. A directory creation and removal test demonstrated that the share was not read-only; the later shortcut upload documented below confirmed file-write access. A shortcut placed in that share caused a scheduled account to authenticate to my Kali VM. I captured its NetNTLMv2 challenge-response, recovered the password offline and connected through WinRM to find the **user flag**.
 
-With an authenticated account, I identified a user without Kerberos pre-authentication, cracked that user's AS-REP hash, and mapped Active Directory permissions in BloodHound. Three account-control steps led to an account with constrained delegation to the target's CIFS service. I used an impersonated service ticket to open an Administrator shell and read the **root flag**. The broad route matches the preferred Reset walkthrough, with commands and outcomes below taken from this lab session (0xb0b, n.d., [https://0xb0b.gitbook.io/writeups/tryhackme/2024/reset](https://0xb0b.gitbook.io/writeups/tryhackme/2024/reset)).
+With an authenticated account, I identified a user without Kerberos pre-authentication, cracked that user's AS-REP hash, and mapped Active Directory permissions in BloodHound. Three account-control steps led to an account with constrained delegation to the target's CIFS service. I used an impersonated service ticket to open an Administrator shell and read the **root flag**.
 
 The successful attack chain involved:
 
@@ -79,7 +79,7 @@ Confirmed lab details used during the walkthrough:
 | BloodHound and Neo4j | Collect and inspect Active Directory relationships |
 | Samba `net rpc password` | Exercise the observed password-change permissions |
 
-No custom Python or shell scripts were created. `ntlm_theft.py` was an existing third-party tool installed at `/opt/ntlm_theft/`. Only its `lnk` generation option was needed (Greenwolf, n.d., [https://github.com/Greenwolf/ntlm_theft](https://github.com/Greenwolf/ntlm_theft)).
+No custom Python or shell scripts were created. `ntlm_theft.py` was an existing third-party tool installed at `/opt/ntlm_theft/`. Only its `lnk` generation option was needed (Greenwolf/NTLM_THEFT. [https://github.com/Greenwolf/ntlm_theft](https://github.com/Greenwolf/ntlm_theft)).
 
 ## Initial Enumeration
 
