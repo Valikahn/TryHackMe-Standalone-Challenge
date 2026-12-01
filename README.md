@@ -101,6 +101,7 @@ There is no promise that challenges will be completed in difficulty order, relea
 | 15 | [Lightroom](https://tryhackme.com/room/lightroom) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/light_challenge.md) |
 | 16 | [BreachBlocker Unlocker](https://tryhackme.com/room/sq4-aoc2025-32LoZ4zePK) | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/breachblocker_unlocker_challenge.md) |
 | 17 | [Phantom Fob](https://tryhackme.com/room/phantomfob) | ![Medium](https://img.shields.io/badge/Medium-orange) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/phantom_fob_challenge.md) |
+| 18 | [Reset](https://tryhackme.com/room/resetui) | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/reset.md) |
 
 > [!NOTE]
 > New entries will be added when a challenge has been completed, reviewed, sanitised and prepared for publication. Repository activity may vary depending on study priorities and available time.
