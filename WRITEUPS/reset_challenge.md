@@ -27,7 +27,7 @@
 
 The TryHackMe team and the wider cyber security community make it possible to practise techniques and understand the associated defensive controls in an authorised environment.
 
-[TryHackMe](https://tryhackme.com/) provides practical cyber security rooms in controlled environments. Reset is a standalone Active Directory challenge with a user flag and a root flag. This account follows the order in which I reached them during the lab (TryHackMe, n.d., [https://tryhackme.com/room/resetui](https://tryhackme.com/room/resetui)).
+[TryHackMe](https://tryhackme.com/) provides practical cyber security rooms in controlled environments. Reset is a standalone Active Directory challenge with a user flag and a root flag. This account follows the order in which I reached them during the lab.
 
 ## Lab Summary
 
