@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/attacktive_directory_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[Attacktive Directory](https://tryhackme.com/room/attacktivedirectory)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Attacktive Directory](https://tryhackme.com/room/attacktivedirectory)*
 
 > [!IMPORTANT]
 >
