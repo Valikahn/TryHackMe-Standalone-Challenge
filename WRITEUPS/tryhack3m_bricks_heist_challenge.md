@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/tryhack3m_bricks_heist_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[TryHack3M: Bricks Heist](https://tryhackme.com/room/tryhack3mbricksheist)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[TryHack3M: Bricks Heist](https://tryhackme.com/room/tryhack3mbricksheist)*
 
 > [!IMPORTANT]
 >
