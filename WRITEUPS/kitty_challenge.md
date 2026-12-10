@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/kitty_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[Kitty](https://tryhackme.com/room/kitty)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Kitty](https://tryhackme.com/room/kitty)*
 
 > [!IMPORTANT]
 >
