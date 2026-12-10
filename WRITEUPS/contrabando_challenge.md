@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/contrabando_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[Contrabando](https://tryhackme.com/room/contrabando)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Contrabando](https://tryhackme.com/room/contrabando)*
 
 > [!IMPORTANT]
 >
