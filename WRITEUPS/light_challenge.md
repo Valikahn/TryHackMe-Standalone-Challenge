@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/light_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[Light](https://tryhackme.com/room/lightroom)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Light](https://tryhackme.com/room/lightroom)*
 
 > [!IMPORTANT]
 >
