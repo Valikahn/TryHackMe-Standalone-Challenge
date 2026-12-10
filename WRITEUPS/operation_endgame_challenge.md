@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/operation_endgame_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[Operation Endgame](https://tryhackme.com/room/operationendgame)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Operation Endgame](https://tryhackme.com/room/operationendgame)*
 
 > [!IMPORTANT]
 >
