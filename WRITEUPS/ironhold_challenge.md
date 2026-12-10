@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/ironhold_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[IronHold](https://tryhackme.com/room/ironhold)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[IronHold](https://tryhackme.com/room/ironhold)*
 
 > [!IMPORTANT]
 >
