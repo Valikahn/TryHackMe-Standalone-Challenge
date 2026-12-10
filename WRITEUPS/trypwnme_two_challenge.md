@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/trypwnme_two_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[TryPwnMe Two](https://tryhackme.com/room/trypwnmetwo)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[TryPwnMe Two](https://tryhackme.com/room/trypwnmetwo)*
 
 > [!IMPORTANT]
 >
