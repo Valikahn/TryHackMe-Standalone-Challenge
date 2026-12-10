@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/matryoshka_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *[Matryoshka](https://tryhackme.com/room/matryoshka)*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Matryoshka](https://tryhackme.com/room/matryoshka)*
 
 > [!IMPORTANT]
 >
