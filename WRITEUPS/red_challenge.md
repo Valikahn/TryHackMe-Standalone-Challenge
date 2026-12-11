@@ -1,6 +1,6 @@
 # Red Challenge
 
-![Banner](./IMAGES/redisl33t_img.png?raw=true)
+![Banner](./../IMAGES/redisl33t_img.png?raw=true)
 
 **Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Red](https://tryhackme.com/room/redisl33t)*
 
