@@ -106,7 +106,7 @@ There is no promise that challenges will be completed in difficulty order, relea
 | 20 | [Brains](https://tryhackme.com/room/brains) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/brains_challenge.md) |
 
 > [!NOTE]
-> New entries will be added when a challenge has been completed, reviewed, sanitised and prepared for publication. Repository activity may vary depending on study priorities and available time.
+> There will be a maximum of 20 challenges listed here, however, new entries will added to the Writeups directory periodically. Repository activity will vary depending on study priorities, requests, and available time.
 
 ## Status Key
 
