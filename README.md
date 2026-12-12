@@ -82,29 +82,37 @@ There is no promise that challenges will be completed in difficulty order, relea
 
 ## Published Writeups
 
-| No. | Challenge | Difficulty | Status |
-| ---: | --- | :---: | :---: |
-| 1 | [SQHell](https://tryhackme.com/room/sqhell) | ![Medium](https://img.shields.io/badge/Medium-orange) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/sqhell_challenge.md) |
-| 2 | [Attacktive Directory](https://tryhackme.com/room/attacktivedirectory) | ![Medium](https://img.shields.io/badge/Medium-orange) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/attacktive_directory_challenge.md) |
-| 3 | [That's The Ticket](https://tryhackme.com/room/thatstheticket) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Issue_Reported](https://img.shields.io/badge/Issue-Reported-orange) |
-| 4 | [TryPwnMe One](https://tryhackme.com/room/trypwnmeone) | ![Medium](https://img.shields.io/badge/Medium-orange) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/trypwnme_one_challenge.md) |
-| 5 | [TryPwnMe Two](https://tryhackme.com/room/trypwnmetwo) | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/trypwnme_two_challenge.md) |
-| 6 | [Matryoshka](https://tryhackme.com/room/matryoshka) | ![Medium](https://img.shields.io/badge/Medium-orange) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/matryoshka_challenge.md) |
-| 7 | [Kitty](https://tryhackme.com/room/kitty) | ![Medium](https://img.shields.io/badge/Medium-orange) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/kitty_challenge.md) |
-| 8 | [Contrabando ](https://tryhackme.com/room/contrabando) | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/contrabando_challenge.md) |
-| 9 | [IronHold](https://tryhackme.com/room/ironhold) | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/ironhold_challenge.md) |
-| 10 | [Message to Garcia](https://tryhackme.com/room/messagetogarcia) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
-| 11 | [Carrotbane of My Existence](https://tryhackme.com/room/sq3-aoc2025-bk3vvbcgiT) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
-| 12 | [Operation Endgame](https://tryhackme.com/room/operationendgame) | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/operation_endgame_challenge.md) |
-| 13 | [Lightroom](https://tryhackme.com/room/lightroom) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/light_challenge.md) |
-| 14 | [BreachBlocker Unlocker](https://tryhackme.com/room/sq4-aoc2025-32LoZ4zePK) | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/breachblocker_unlocker_challenge.md) |
-| 15 | [Phantom Fob](https://tryhackme.com/room/phantomfob) | ![Medium](https://img.shields.io/badge/Medium-orange) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/phantom_fob_challenge.md) |
-| 16 | [Reset](https://tryhackme.com/room/resetui) | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/reset_challenge.md) |
-| 17 | [TryHack3M: Bricks Heist](https://tryhackme.com/room/tryhack3mbricksheist) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/tryhack3m_bricks_heist_challenge.md) |
-| 18 | [Brains](https://tryhackme.com/room/brains) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/brains_challenge.md) |
+| No. | Challenge | Difficulty | Classification | Status |
+| ---: | --- | :---: | :---: | :---: |
+| 1 | [SQHell](https://tryhackme.com/room/sqhell) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/sqhell_challenge.md) |
+| 2 | [Attacktive Directory](https://tryhackme.com/room/attacktivedirectory) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/attacktive_directory_challenge.md) |
+| 3 | [That's The Ticket](https://tryhackme.com/room/thatstheticket) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | ![Issue_Reported](https://img.shields.io/badge/Issue-Reported-orange) |
+| 4 | [TryPwnMe One](https://tryhackme.com/room/trypwnmeone) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/trypwnme_one_challenge.md) |
+| 5 | [TryPwnMe Two](https://tryhackme.com/room/trypwnmetwo) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/trypwnme_two_challenge.md) |
+| 6 | [Matryoshka](https://tryhackme.com/room/matryoshka) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/matryoshka_challenge.md) |
+| 7 | [Kitty](https://tryhackme.com/room/kitty) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/kitty_challenge.md) |
+| 8 | [Contrabando ](https://tryhackme.com/room/contrabando) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/contrabando_challenge.md) |
+| 9 | [IronHold](https://tryhackme.com/room/ironhold) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/ironhold_challenge.md) |
+| 10 | [Message to Garcia](https://tryhackme.com/room/messagetogarcia) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 11 | [Carrotbane of My Existence](https://tryhackme.com/room/sq3-aoc2025-bk3vvbcgiT) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 12 | [Operation Endgame](https://tryhackme.com/room/operationendgame) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/operation_endgame_challenge.md) |
+| 13 | [Lightroom](https://tryhackme.com/room/lightroom) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/light_challenge.md) |
+| 14 | [BreachBlocker Unlocker](https://tryhackme.com/room/sq4-aoc2025-32LoZ4zePK) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/breachblocker_unlocker_challenge.md) |
+| 15 | [Phantom Fob](https://tryhackme.com/room/phantomfob) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/phantom_fob_challenge.md) |
+| 16 | [Reset](https://tryhackme.com/room/resetui) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/reset_challenge.md) |
+| 17 | [TryHack3M: Bricks Heist](https://tryhackme.com/room/tryhack3mbricksheist) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Purple](https://img.shields.io/badge/Purple_Team-purple) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/tryhack3m_bricks_heist_challenge.md) |
+| 18 | [Brains](https://tryhackme.com/room/brains) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Purple](https://img.shields.io/badge/Purple_Team-purple) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/brains_challenge.md) |
+| 19 | [The Marketplace](https://tryhackme.com/room/marketplace) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 20 | [Anonymous Playground](https://tryhackme.com/room/anonymousplayground) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
 
 > [!NOTE]
 > There will be a maximum of 20 challenges listed here, however, new entries will added to the Writeups directory periodically. Repository activity will vary depending on study priorities, requests, and available time. You can navigate to the [Writeups](https://github.com/Valikahn/TryHackMe-Standalone-Challenge/tree/main/WRITEUPS) directly from this link.
+
+### Challenge Classification
+
+- ![Red Team](https://img.shields.io/badge/Red_Team-red) - Offensive security, penetration testing, vulnerability exploitation and adversary simulation.
+- ![Blue Team](https://img.shields.io/badge/Blue_Team-blue) - Defensive security, threat hunting, digital forensics and incident response.
+- ![Purple Team](https://img.shields.io/badge/Purple_Team-purple) - Challenges incorporating both offensive and defensive security techniques.
 
 ## Status Key
 
