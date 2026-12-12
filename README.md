@@ -106,7 +106,7 @@ There is no promise that challenges will be completed in difficulty order, relea
 | 20 | [Brains](https://tryhackme.com/room/brains) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/brains_challenge.md) |
 
 > [!NOTE]
-> There will be a maximum of 20 challenges listed here, however, new entries will added to the Writeups directory periodically. Repository activity will vary depending on study priorities, requests, and available time.
+> There will be a maximum of 20 challenges listed here, however, new entries will added to the Writeups directory periodically. Repository activity will vary depending on study priorities, requests, and available time. You can navigate to the [Writeups](https://github.com/Valikahn/TryHackMe-Standalone-Challenge/tree/main/WRITEUPS) directly from this link.
 
 ## Status Key
 
