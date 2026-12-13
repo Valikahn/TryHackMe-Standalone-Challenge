@@ -102,7 +102,7 @@ There is no promise that challenges will be completed in difficulty order, relea
 | 16 | [Reset](https://tryhackme.com/room/resetui) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/reset_challenge.md) |
 | 17 | [TryHack3M: Bricks Heist](https://tryhackme.com/room/tryhack3mbricksheist) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Purple](https://img.shields.io/badge/Purple_Team-purple) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/tryhack3m_bricks_heist_challenge.md) |
 | 18 | [Brains](https://tryhackme.com/room/brains) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Purple](https://img.shields.io/badge/Purple_Team-purple) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/brains_challenge.md) |
-| 19 | [The Marketplace](https://tryhackme.com/room/marketplace) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 19 | [The Marketplace](https://tryhackme.com/room/marketplace) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./the_marketplace_challenge.md) |
 | 20 | [Anonymous Playground](https://tryhackme.com/room/anonymousplayground) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
 
 > [!NOTE]
