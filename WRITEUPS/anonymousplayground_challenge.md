@@ -1,6 +1,6 @@
 # Anonymous Playground Challenge
 
-![Banner](./IMAGES/anonymousplayground_img.png?raw=true)
+![Banner](./../IMAGES/anonymousplayground_img.png?raw=true)
 
 **Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *Anonymous Playground*
 
