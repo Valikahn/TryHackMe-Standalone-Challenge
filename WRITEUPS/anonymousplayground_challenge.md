@@ -2,7 +2,7 @@
 
 ![Banner](./../IMAGES/anonymousplayground_img.png?raw=true)
 
-**Category:** *Standalone Challenge* | **Section:** *TryHackMe Challenges* | **Challenge:** *Anonymous Playground*
+**Category:** *Standalone Challenge* | **Section:** *[TryHackMe Challenges](https://tryhackme.com/challenges)* | **Challenge:** *[Attacktive Directory](https://tryhackme.com/room/anonymousplayground)*
 
 > [!IMPORTANT]
 >
