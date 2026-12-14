@@ -104,9 +104,22 @@ There is no promise that challenges will be completed in difficulty order, relea
 | 18 | [Brains](https://tryhackme.com/room/brains) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Purple](https://img.shields.io/badge/Purple_Team-purple) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/brains_challenge.md) |
 | 19 | [The Marketplace](https://tryhackme.com/room/marketplace) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/the_marketplace_challenge.md) |
 | 20 | [Anonymous Playground](https://tryhackme.com/room/anonymousplayground) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](./WRITEUPS/anonymousplayground_challenge.md) |
+| 21 | [Expose](https://tryhackme.com/room/expose) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 22 | [Publisher](https://tryhackme.com/room/publisher) | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 23 | [Road](https://tryhackme.com/room/road) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 24 | [Bookstore](https://tryhackme.com/room/bookstoreoc) | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 25 | [Daily Bugle](https://tryhackme.com/room/dailybugle) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 26 | [Racetrack Bank](https://tryhackme.com/room/racetrackbank) | ![Hard](https://img.shields.io/badge/Hard-red) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 27 | [Osiris](https://tryhackme.com/room/osiris) | ![Insane](https://img.shields.io/badge/Insane-purple) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 28 | [Scheme Catcher](https://tryhackme.com/room/sq2-aoc2025-JxiOKUSD9R) | ![Insane](https://img.shields.io/badge/Insane-purple) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 29 | [Snowy ARMageddon](https://tryhackme.com/room/armageddon2r) | ![Insane](https://img.shields.io/badge/Insane-purple) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 30 | [Frosteau Busy with Vim](https://tryhackme.com/room/busyvimfrosteau) | ![Insane](https://img.shields.io/badge/Insane-purple) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 31 | [Crocc Crew](https://tryhackme.com/room/crocccrew) | ![Insane](https://img.shields.io/badge/Insane-purple) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 32 | [You're in a cave](https://tryhackme.com/room/inacave) | ![Insane](https://img.shields.io/badge/Insane-purple) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
+| 33 | [Theseus](https://tryhackme.com/room/theseus) | ![Insane](https://img.shields.io/badge/Insane-purple) | ![Red Team](https://img.shields.io/badge/Red_Team-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) |
 
 > [!NOTE]
-> There will be a maximum of 20 challenges listed here, however, new entries will added to the Writeups directory periodically. Repository activity will vary depending on study priorities, requests, and available time. You can navigate to the [Writeups](https://github.com/Valikahn/TryHackMe-Standalone-Challenge/tree/main/WRITEUPS) directly from this link.
+> There will be a maximum of 50 challenges listed here, however, new entries will be added to the Writeups directory periodically. Repository activity will vary depending on study priorities, requests, and available time. You can navigate to the [Writeups](https://github.com/Valikahn/TryHackMe-Standalone-Challenge/tree/main/WRITEUPS) directly from this link.
 
 ### Challenge Classification
 
