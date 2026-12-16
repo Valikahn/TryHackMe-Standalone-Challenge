@@ -583,13 +583,6 @@ The four flag discoveries are summarised below:
 - Do not bind model registries or inference APIs to shared host-gateway interfaces reachable from every container or forwarded session; place them on a segregated network segment with authenticated access.
 - Never embed secrets in system prompts, modelfiles or model metadata. Assume all model configuration is readable by anyone who can reach the API, and store any real token elsewhere.
 
-### Operational Hygiene
-
-- Review `/etc/hosts` regularly when using your own VM, removing stale room mappings whilst preserving essential system entries; rooms with many virtual hosts clog the file fastest.
-- Record the target allocation, local hostnames and `tun0` address at the start of each session, and re-verify after any machine restart.
-- Maintain separate working directories per challenge and retain scan output, payload artefacts and catcher logs for review.
-- Remove any DNS records injected during the lab from the target's management portal before the room expires, so the artefacts of practice are not left behind.
-
 ## Disclaimer
 
 This writeup is intended solely for education, training and documentation of an authorised TryHackMe lab.
